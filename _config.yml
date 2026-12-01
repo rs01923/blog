@@ -2,9 +2,8 @@
 title: My Blog
 description: Thoughts, notes and things I've learned.
 
-# Replace YOUR-USERNAME with your GitHub username
-url: "https://YOUR-USERNAME.github.io"
-baseurl: ""
+url: "https://rs01923.github.io"
+baseurl: "/blog"
 
 # Theme and plugins (all supported natively by GitHub Pages)
 theme: minima
@@ -12,12 +11,9 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
-# Nice URLs: /2026/12/01/post-title/
 permalink: /:year/:month/:day/:title/
 
-# Show a short excerpt of each post on the home page
 show_excerpts: true
-
 timezone: Europe/London
 
 exclude:
