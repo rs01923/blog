@@ -1,6 +1,6 @@
 # Site settings — edit these
-title: My Blog
-description: Thoughts, notes and things I've learned.
+title:
+description:
 
 url: "https://rs01923.github.io"
 baseurl: "/blog"
