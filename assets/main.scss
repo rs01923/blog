@@ -1,0 +1,31 @@
+---
+---
+
+@import "minima";
+
+.highlight {
+  .k, .kc, .kd, .kn, .kp, .kr, .ow { color: #a626a4; }
+  .kt { color: #c18401; }
+  .nf { color: #4078f2; }
+  .cp { color: #a626a4; font-weight: normal; }
+}
+
+.highlighter-rouge.collapsed pre {
+  max-height: 18em;
+  overflow-y: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 75%, transparent);
+  mask-image: linear-gradient(to bottom, #000 75%, transparent);
+}
+
+.code-toggle {
+  display: block;
+  margin: -10px 0 15px;
+  padding: 4px 10px;
+  font: inherit;
+  font-size: 0.875em;
+  color: #2a7ae2;
+  background: none;
+  border: 1px solid #e8e8e8;
+  border-radius: 3px;
+  cursor: pointer;
+}
