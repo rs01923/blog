@@ -1,13 +1,55 @@
 ---
 ---
 
+$text-color:       #d4d4d4;
+$background-color: #1e1f21;
+$brand-color:      #6cb2ff;
+$grey-color:       #8b8f94;
+$grey-color-light: #34373b;
+$grey-color-dark:  #b8bcc0;
+$code-background:  #282c34;
+
 @import "minima";
 
+:root {
+  color-scheme: dark;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #f0f0f0;
+}
+
+a:visited {
+  color: #a98bff;
+}
+
+pre,
+code,
+.highlight,
+.highlighter-rouge .highlight {
+  background-color: $code-background;
+}
+
 .highlight {
-  .k, .kc, .kd, .kn, .kp, .kr, .ow { color: #a626a4; }
-  .kt { color: #c18401; }
-  .nf { color: #4078f2; }
-  .cp { color: #a626a4; font-weight: normal; }
+  color: #abb2bf;
+
+  .c, .cm, .c1, .cs, .cp, .cpf { color: #7f848e; font-style: italic; font-weight: normal; }
+  .k, .kc, .kd, .kn, .kp, .kr, .ow { color: #c678dd; font-weight: normal; }
+  .kt, .nc { color: #e5c07b; font-weight: normal; }
+  .nf, .fm { color: #61afef; font-weight: normal; }
+  .o { color: #56b6c2; font-weight: normal; }
+  .m, .mf, .mh, .mi, .mo, .il, .mb, .mx { color: #d19a66; }
+  .s, .sa, .sb, .sc, .sd, .s2, .se, .sh, .si, .sx, .s1, .dl { color: #98c379; }
+  .sr, .ss { color: #56b6c2; }
+  .na, .nv, .vc, .vg, .vi, .no { color: #e06c75; }
+  .nb, .bp { color: #e5c07b; }
+  .nt { color: #e06c75; }
+  .nn { color: #abb2bf; }
+  .ne { color: #e06c75; font-weight: normal; }
+  .err { color: #e06c75; background-color: transparent; }
+  .gd, .gd .x { color: #e06c75; background-color: rgba(224, 108, 117, 0.15); }
+  .gi, .gi .x { color: #98c379; background-color: rgba(152, 195, 121, 0.15); }
+  .w { color: #4b5263; }
 }
 
 .highlighter-rouge.collapsed pre {
@@ -23,9 +65,9 @@
   padding: 4px 10px;
   font: inherit;
   font-size: 0.875em;
-  color: #2a7ae2;
+  color: $brand-color;
   background: none;
-  border: 1px solid #e8e8e8;
+  border: 1px solid $grey-color-light;
   border-radius: 3px;
   cursor: pointer;
 }
@@ -37,14 +79,14 @@
 .post-card {
   display: block;
   padding: 16px 20px;
-  border: 1px solid rgba(128, 128, 128, 0.25);
+  border: 1px solid $grey-color-light;
   border-radius: 8px;
   transition: border-color 0.15s, background-color 0.15s;
 
   &:hover {
     text-decoration: none;
-    border-color: #2a7ae2;
-    background-color: rgba(42, 122, 226, 0.06);
+    border-color: $brand-color;
+    background-color: rgba(108, 178, 255, 0.06);
   }
 
   .post-link {
@@ -56,5 +98,5 @@
 
 .post-summary {
   margin: 6px 0 0;
-  color: #828282;
+  color: $grey-color;
 }
