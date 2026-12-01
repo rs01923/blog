@@ -13,7 +13,6 @@ plugins:
 
 permalink: /:year/:month/:day/:title/
 
-show_excerpts: true
 timezone: Europe/London
 
 exclude:

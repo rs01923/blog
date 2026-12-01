@@ -3,6 +3,7 @@ layout: post
 title: "Bypassing Hertz Anti-Freecam"
 date: 2026-12-01 00:00:00 +0000
 tags: [meta]
+description: "Reversing the shader resource pack behind Hertz's \"Camera Guard\" and getting freecam working again."
 ---
 
 ## What is Hertz Anti-Freecam?

@@ -29,3 +29,32 @@
   border-radius: 3px;
   cursor: pointer;
 }
+
+.post-list > li {
+  margin-bottom: 16px;
+}
+
+.post-card {
+  display: block;
+  padding: 16px 20px;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  border-radius: 8px;
+  transition: border-color 0.15s, background-color 0.15s;
+
+  &:hover {
+    text-decoration: none;
+    border-color: #2a7ae2;
+    background-color: rgba(42, 122, 226, 0.06);
+  }
+
+  .post-link {
+    margin: 4px 0 0;
+    font-size: 1.5em;
+    font-weight: 600;
+  }
+}
+
+.post-summary {
+  margin: 6px 0 0;
+  color: #828282;
+}
