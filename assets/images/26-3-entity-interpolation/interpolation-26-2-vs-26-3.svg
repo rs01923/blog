@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 660" font-family="Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="778" height="658" rx="12" fill="#1e1f21" stroke="#34373b" stroke-width="2"/>
+<text x="390.0" y="36" font-size="18" font-weight="bold" fill="#e8e8e8" text-anchor="middle">same packets, one arrives a tick late</text>
+<text x="70" y="78" font-size="16" font-weight="bold" fill="#e8e8e8">26.2: each packet starts a new 3 tick lerp</text>
+<text x="70" y="98" font-size="12" fill="#a0a0a0">3 ticks of lerp, packets every 2 ticks, so theres always a tick of slack</text>
+<line x1="70" y1="290.0" x2="750" y2="290.0" stroke="#4a4d55"/>
+<line x1="70" y1="290.0" x2="70" y2="100.0" stroke="#4a4d55"/>
+<text x="60" y="195.0" font-size="12" fill="#a0a0a0" text-anchor="middle" transform="rotate(-90 56 195.0)">position</text>
+<text x="70.0" y="306.0" font-size="11" fill="#8c8c8c" text-anchor="middle">0</text>
+<text x="145.55555555555554" y="306.0" font-size="11" fill="#8c8c8c" text-anchor="middle">2</text>
+<text x="221.11111111111111" y="306.0" font-size="11" fill="#8c8c8c" text-anchor="middle">4</text>
+<text x="296.66666666666663" y="306.0" font-size="11" fill="#8c8c8c" text-anchor="middle">6</text>
+<text x="372.22222222222223" y="306.0" font-size="11" fill="#8c8c8c" text-anchor="middle">8</text>
+<text x="447.77777777777777" y="306.0" font-size="11" fill="#8c8c8c" text-anchor="middle">10</text>
+<text x="523.3333333333333" y="306.0" font-size="11" fill="#8c8c8c" text-anchor="middle">12</text>
+<text x="598.8888888888889" y="306.0" font-size="11" fill="#8c8c8c" text-anchor="middle">14</text>
+<text x="674.4444444444445" y="306.0" font-size="11" fill="#8c8c8c" text-anchor="middle">16</text>
+<text x="750.0" y="306.0" font-size="11" fill="#8c8c8c" text-anchor="middle">18</text>
+<line x1="70.0" y1="290.0" x2="674.4444444444445" y2="100.0" stroke="#4a4d55" stroke-dasharray="5,4"/>
+<line x1="145.55555555555554" y1="290.0" x2="145.55555555555554" y2="282.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="221.11111111111111" y1="290.0" x2="221.11111111111111" y2="282.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="334.44444444444446" y1="290.0" x2="334.44444444444446" y2="282.0" stroke="#ff6b5e" stroke-width="3"/>
+<line x1="372.22222222222223" y1="290.0" x2="372.22222222222223" y2="282.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="447.77777777777777" y1="290.0" x2="447.77777777777777" y2="282.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="523.3333333333333" y1="290.0" x2="523.3333333333333" y2="282.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="598.8888888888889" y1="290.0" x2="598.8888888888889" y2="282.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="674.4444444444445" y1="290.0" x2="674.4444444444445" y2="282.0" stroke="#5b9bff" stroke-width="3"/>
+<polyline points="70.0,290.0 107.77777777777777,290.0 145.55555555555554,282.0833333333333 183.33333333333331,274.1666666666667 221.11111111111111,263.6111111111111 258.8888888888889,253.05555555555554 296.66666666666663,242.5 334.44444444444446,234.58333333333331 372.22222222222223,221.38888888888889 410.0,208.19444444444446 447.77777777777777,195.87962962962962 485.55555555555554,183.5648148148148 523.3333333333333,171.54320987654322 561.1111111111111,159.5216049382716 598.8888888888889,147.5977366255144 636.6666666666666,135.67386831275718 674.4444444444445,123.78257887517145 712.2222222222222,111.89128943758573 750.0,100.0" fill="none" stroke="#3fd27f" stroke-width="3"/>
+<circle cx="70.0" cy="290.0" r="3.5" fill="#3fd27f"/>
+<circle cx="107.77777777777777" cy="290.0" r="3.5" fill="#3fd27f"/>
+<circle cx="145.55555555555554" cy="282.0833333333333" r="3.5" fill="#3fd27f"/>
+<circle cx="183.33333333333331" cy="274.1666666666667" r="3.5" fill="#3fd27f"/>
+<circle cx="221.11111111111111" cy="263.6111111111111" r="3.5" fill="#3fd27f"/>
+<circle cx="258.8888888888889" cy="253.05555555555554" r="3.5" fill="#3fd27f"/>
+<circle cx="296.66666666666663" cy="242.5" r="3.5" fill="#3fd27f"/>
+<circle cx="334.44444444444446" cy="234.58333333333331" r="3.5" fill="#3fd27f"/>
+<circle cx="372.22222222222223" cy="221.38888888888889" r="3.5" fill="#3fd27f"/>
+<circle cx="410.0" cy="208.19444444444446" r="3.5" fill="#3fd27f"/>
+<circle cx="447.77777777777777" cy="195.87962962962962" r="3.5" fill="#3fd27f"/>
+<circle cx="485.55555555555554" cy="183.5648148148148" r="3.5" fill="#3fd27f"/>
+<circle cx="523.3333333333333" cy="171.54320987654322" r="3.5" fill="#3fd27f"/>
+<circle cx="561.1111111111111" cy="159.5216049382716" r="3.5" fill="#3fd27f"/>
+<circle cx="598.8888888888889" cy="147.5977366255144" r="3.5" fill="#3fd27f"/>
+<circle cx="636.6666666666666" cy="135.67386831275718" r="3.5" fill="#3fd27f"/>
+<circle cx="674.4444444444445" cy="123.78257887517145" r="3.5" fill="#3fd27f"/>
+<circle cx="712.2222222222222" cy="111.89128943758573" r="3.5" fill="#3fd27f"/>
+<circle cx="750.0" cy="100.0" r="3.5" fill="#3fd27f"/>
+<text x="70" y="348" font-size="16" font-weight="bold" fill="#e8e8e8">26.3: each packet adds a 2 tick step to a queue</text>
+<text x="70" y="368" font-size="12" fill="#a0a0a0">steps are as long as the gap between packets, so theres no slack</text>
+<line x1="70" y1="560.0" x2="750" y2="560.0" stroke="#4a4d55"/>
+<line x1="70" y1="560.0" x2="70" y2="370.0" stroke="#4a4d55"/>
+<text x="60" y="465.0" font-size="12" fill="#a0a0a0" text-anchor="middle" transform="rotate(-90 56 465.0)">position</text>
+<text x="70.0" y="576.0" font-size="11" fill="#8c8c8c" text-anchor="middle">0</text>
+<text x="145.55555555555554" y="576.0" font-size="11" fill="#8c8c8c" text-anchor="middle">2</text>
+<text x="221.11111111111111" y="576.0" font-size="11" fill="#8c8c8c" text-anchor="middle">4</text>
+<text x="296.66666666666663" y="576.0" font-size="11" fill="#8c8c8c" text-anchor="middle">6</text>
+<text x="372.22222222222223" y="576.0" font-size="11" fill="#8c8c8c" text-anchor="middle">8</text>
+<text x="447.77777777777777" y="576.0" font-size="11" fill="#8c8c8c" text-anchor="middle">10</text>
+<text x="523.3333333333333" y="576.0" font-size="11" fill="#8c8c8c" text-anchor="middle">12</text>
+<text x="598.8888888888889" y="576.0" font-size="11" fill="#8c8c8c" text-anchor="middle">14</text>
+<text x="674.4444444444445" y="576.0" font-size="11" fill="#8c8c8c" text-anchor="middle">16</text>
+<text x="750.0" y="576.0" font-size="11" fill="#8c8c8c" text-anchor="middle">18</text>
+<line x1="70.0" y1="560.0" x2="674.4444444444445" y2="370.0" stroke="#4a4d55" stroke-dasharray="5,4"/>
+<line x1="145.55555555555554" y1="560.0" x2="145.55555555555554" y2="552.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="221.11111111111111" y1="560.0" x2="221.11111111111111" y2="552.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="334.44444444444446" y1="560.0" x2="334.44444444444446" y2="552.0" stroke="#ff6b5e" stroke-width="3"/>
+<line x1="372.22222222222223" y1="560.0" x2="372.22222222222223" y2="552.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="447.77777777777777" y1="560.0" x2="447.77777777777777" y2="552.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="523.3333333333333" y1="560.0" x2="523.3333333333333" y2="552.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="598.8888888888889" y1="560.0" x2="598.8888888888889" y2="552.0" stroke="#5b9bff" stroke-width="3"/>
+<line x1="674.4444444444445" y1="560.0" x2="674.4444444444445" y2="552.0" stroke="#5b9bff" stroke-width="3"/>
+<rect x="252.8888888888889" y="490.5" width="49.777777777777715" height="30" rx="6" fill="#ff6b5e" opacity="0.15"/>
+<text x="277.77777777777777" y="478.5" font-size="12" font-weight="bold" fill="#ff6b5e" text-anchor="middle">stops, queue ran out</text>
+<polyline points="70.0,560.0 107.77777777777777,560.0 145.55555555555554,548.125 183.33333333333331,536.25 221.11111111111111,524.375 258.8888888888889,512.5 296.66666666666663,512.5 334.44444444444446,500.625 372.22222222222223,488.75 410.0,473.90625 447.77777777777777,460.546875 485.55555555555554,446.07421875 523.3333333333333,432.900390625 561.1111111111111,419.49462890625 598.8888888888889,406.854248046875 636.6666666666666,394.28924560546875 674.4444444444445,382.0692443847656 712.2222222222222,370.0 750.0,370.0" fill="none" stroke="#b98cff" stroke-width="3"/>
+<circle cx="70.0" cy="560.0" r="3.5" fill="#b98cff"/>
+<circle cx="107.77777777777777" cy="560.0" r="3.5" fill="#b98cff"/>
+<circle cx="145.55555555555554" cy="548.125" r="3.5" fill="#b98cff"/>
+<circle cx="183.33333333333331" cy="536.25" r="3.5" fill="#b98cff"/>
+<circle cx="221.11111111111111" cy="524.375" r="3.5" fill="#b98cff"/>
+<circle cx="258.8888888888889" cy="512.5" r="3.5" fill="#b98cff"/>
+<circle cx="296.66666666666663" cy="512.5" r="3.5" fill="#b98cff"/>
+<circle cx="334.44444444444446" cy="500.625" r="3.5" fill="#b98cff"/>
+<circle cx="372.22222222222223" cy="488.75" r="3.5" fill="#b98cff"/>
+<circle cx="410.0" cy="473.90625" r="3.5" fill="#b98cff"/>
+<circle cx="447.77777777777777" cy="460.546875" r="3.5" fill="#b98cff"/>
+<circle cx="485.55555555555554" cy="446.07421875" r="3.5" fill="#b98cff"/>
+<circle cx="523.3333333333333" cy="432.900390625" r="3.5" fill="#b98cff"/>
+<circle cx="561.1111111111111" cy="419.49462890625" r="3.5" fill="#b98cff"/>
+<circle cx="598.8888888888889" cy="406.854248046875" r="3.5" fill="#b98cff"/>
+<circle cx="636.6666666666666" cy="394.28924560546875" r="3.5" fill="#b98cff"/>
+<circle cx="674.4444444444445" cy="382.0692443847656" r="3.5" fill="#b98cff"/>
+<circle cx="712.2222222222222" cy="370.0" r="3.5" fill="#b98cff"/>
+<circle cx="750.0" cy="370.0" r="3.5" fill="#b98cff"/>
+<line x1="70" y1="620" x2="70" y2="612" stroke="#5b9bff" stroke-width="3"/><text x="78" y="620" font-size="12" fill="#b4b4b4">packet arrives</text>
+<line x1="200" y1="620" x2="200" y2="612" stroke="#ff6b5e" stroke-width="3"/><text x="208" y="620" font-size="12" fill="#b4b4b4">late packet</text>
+<line x1="310" y1="616" x2="345" y2="616" stroke="#4a4d55" stroke-dasharray="5,4"/><text x="353" y="620" font-size="12" fill="#b4b4b4">server position</text>
+<text x="750" y="620" font-size="12" fill="#8c8c8c" text-anchor="end">x axis = client ticks</text>
+</svg>

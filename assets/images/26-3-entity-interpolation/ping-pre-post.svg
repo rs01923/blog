@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 540" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b9bff"/>
+    </marker>
+    <marker id="dark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d4d4d4"/>
+    </marker>
+    <marker id="purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b98cff"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="778" height="538" rx="12" fill="#1e1f21" stroke="#34373b" stroke-width="2"/>
+
+  <text x="250" y="40" text-anchor="middle" font-size="18" font-weight="bold" fill="#e8e8e8">Server</text>
+  <text x="640" y="40" text-anchor="middle" font-size="18" font-weight="bold" fill="#e8e8e8">Client</text>
+  <line x1="250" y1="55" x2="250" y2="500" stroke="#5c5f66" stroke-width="2"/>
+  <line x1="640" y1="55" x2="640" y2="500" stroke="#5c5f66" stroke-width="2"/>
+
+  <rect x="40" y="70" width="190" height="270" rx="6" fill="#2a2c30"/>
+  <text x="135" y="200" text-anchor="middle" fill="#c8c8c8" font-weight="bold">move NOT applied</text>
+  <text x="135" y="220" text-anchor="middle" fill="#a0a0a0" font-size="12">no pong for pre yet</text>
+
+  <rect x="40" y="340" width="190" height="70" rx="6" fill="#46380f"/>
+  <text x="135" y="372" text-anchor="middle" fill="#ffd27a" font-weight="bold">MAYBE applied</text>
+  <text x="135" y="390" text-anchor="middle" fill="#ffd27a" font-size="12">allow both</text>
+
+  <rect x="40" y="410" width="190" height="90" rx="6" fill="#1c3b24"/>
+  <text x="135" y="452" text-anchor="middle" fill="#8fe39a" font-weight="bold">move applied</text>
+  <text x="135" y="470" text-anchor="middle" fill="#8fe39a" font-size="12">pong for post is back</text>
+
+  <text x="262" y="96" fill="#b4b4b4" font-size="12">start of server tick</text>
+  <line x1="250" y1="100" x2="636" y2="200" stroke="#5b9bff" stroke-width="2.5" marker-end="url(#blue)"/>
+  <text x="445" y="138" text-anchor="middle" fill="#5b9bff" font-weight="bold">ping 1 (pre)</text>
+
+  <line x1="250" y1="140" x2="636" y2="240" stroke="#d4d4d4" stroke-width="2.5" marker-end="url(#dark)"/>
+  <text x="445" y="178" text-anchor="middle" fill="#d4d4d4" font-weight="bold">entity move</text>
+
+  <text x="262" y="196" fill="#b4b4b4" font-size="12">end of server tick</text>
+  <line x1="250" y1="200" x2="636" y2="300" stroke="#5b9bff" stroke-width="2.5" marker-end="url(#blue)"/>
+  <text x="445" y="238" text-anchor="middle" fill="#5b9bff" font-weight="bold">ping 2 (post)</text>
+
+  <circle cx="640" cy="200" r="5" fill="#5b9bff"/>
+  <circle cx="640" cy="240" r="5" fill="#d4d4d4"/>
+  <circle cx="640" cy="300" r="5" fill="#5b9bff"/>
+  <text x="652" y="204" fill="#c8c8c8" font-size="12">handles pre</text>
+  <text x="652" y="244" fill="#c8c8c8" font-size="12">handles move?</text>
+  <line x1="600" y1="270" x2="680" y2="270" stroke="#ff6b5e" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="652" y="264" fill="#ff6b5e" font-size="12" font-weight="bold">client tick</text>
+  <text x="652" y="304" fill="#c8c8c8" font-size="12">handles post</text>
+
+  <line x1="640" y1="205" x2="254" y2="338" stroke="#b98cff" stroke-width="2.5" marker-end="url(#purple)"/>
+  <text x="350" y="318" text-anchor="middle" fill="#b98cff" font-weight="bold">pong 1</text>
+
+  <line x1="640" y1="305" x2="254" y2="408" stroke="#b98cff" stroke-width="2.5" marker-end="url(#purple)"/>
+  <text x="350" y="404" text-anchor="middle" fill="#b98cff" font-weight="bold">pong 2</text>
+
+  <text x="390" y="528" text-anchor="middle" fill="#a0a0a0" font-size="12">time goes down. the client answers each ping the moment it handles it, in order</text>
+</svg>
